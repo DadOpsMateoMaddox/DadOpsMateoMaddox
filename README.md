@@ -26,6 +26,8 @@ Reverse Malware Engineering / Penetration Testing track.
 - **AI Red Teaming** — identifying and exploiting vulnerabilities in AI systems before adversaries do
 - **Agentic Swarm Detection & Disruption** — detecting and disrupting coordinated multi-agent systems using active measures
 - Deception engineering and honeypot infrastructure
+- Pentesting (Ethical Hacking)
+- AI Cyber-Assisted cyber attack Research
 - Detection engineering and telemetry analysis
 - Cloud security, especially AWS
 - Malware analysis and reverse engineering
